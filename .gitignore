@@ -1,0 +1,61 @@
+# =====================
+# Python
+# =====================
+__pycache__/
+*.py[cod]
+*.so
+
+
+# =====================
+# Jupyter
+# =====================
+.ipynb_checkpoints/
+
+
+# =====================
+# Conda / Environment
+# =====================
+.env
+
+
+# =====================
+# Remote sensing data
+# =====================
+
+# Raw satellite data
+data/raw/
+data/processed/
+data/samples/
+
+# Raster data
+*.tif
+*.tiff
+*.jp2
+*.hdf
+*.nc
+
+
+# =====================
+# Deep learning models
+# =====================
+
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+
+
+# =====================
+# Results
+# =====================
+
+results/maps/
+results/predictions/
+logs/
+
+
+# =====================
+# macOS
+# =====================
+
+.DS_Store
